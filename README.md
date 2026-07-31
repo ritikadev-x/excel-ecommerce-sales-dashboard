@@ -27,8 +27,7 @@ This project showcases an end-to-end sales analysis workflow in Microsoft Excel.
 
 ## Dashboard
 
-> ![Dashboard](Images/Dashboard.png)
-
+> ![Dashboard](Dashboard.png)
 ---
 
 # 📁 Project Structure
